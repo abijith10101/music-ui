@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Music Player</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="player-container">
+        <div class="album-art">
+            <img src="https://via.placeholder.com/250" alt="Album Cover" id="cover">
+        </div>
+
+        <div class="song-info">
+            <h1 id="title">Midnight City</h1>
+            <h2 id="artist">M83</h2>
+        </div>
+
+        <div class="progress-container">
+            <input type="range" class="progress-bar" id="progress" value="30" min="0" max="100">
+            <div class="time-codes">
+                <span>1:12</span>
+                <span>4:03</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-secondary"><i class="fas fa-backward"></i></button>
+            <button class="btn-main"><i class="fas fa-play"></i></button>
+            <button class="btn-secondary"><i class="fas fa-forward"></i></button>
+        </div>
+    </div>
+</body>
+</html>
